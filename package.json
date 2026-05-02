@@ -1,0 +1,10 @@
+{
+  "name": "WinterCamp",
+  "uuid": "0f2ee14a-db03-4d38-a912-f61c99cbad0d",
+  "creator": {
+    "version": "3.8.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}
